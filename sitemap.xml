@@ -10,6 +10,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/ratgeber/bootsluke-offen-halten.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://waterwishnl.github.io/nl/gids/bootluik-open-houden.html"/>
   </url>
+  <url><loc>https://waterwishnl.github.io/guide/boat-owner-gift-ideas.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/guide/boat-owner-gift-ideas.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/ratgeber/geschenkideen-segler.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://waterwishnl.github.io/nl/gids/cadeau-booteigenaar.html"/>
+  </url>
   <url><loc>https://waterwishnl.github.io/de/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/"/>
@@ -20,6 +25,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/ratgeber/bootsluke-offen-halten.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://waterwishnl.github.io/nl/gids/bootluik-open-houden.html"/>
   </url>
+  <url><loc>https://waterwishnl.github.io/de/ratgeber/geschenkideen-segler.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/guide/boat-owner-gift-ideas.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/ratgeber/geschenkideen-segler.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://waterwishnl.github.io/nl/gids/cadeau-booteigenaar.html"/>
+  </url>
   <url><loc>https://waterwishnl.github.io/nl/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/"/>
@@ -29,5 +39,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/guide/stop-hatch-slamming.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/ratgeber/bootsluke-offen-halten.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://waterwishnl.github.io/nl/gids/bootluik-open-houden.html"/>
+  </url>
+  <url><loc>https://waterwishnl.github.io/nl/gids/cadeau-booteigenaar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/guide/boat-owner-gift-ideas.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/ratgeber/geschenkideen-segler.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://waterwishnl.github.io/nl/gids/cadeau-booteigenaar.html"/>
   </url>
 </urlset>
