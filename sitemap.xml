@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://waterwishnl.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://waterwishnl.github.io/nl/"/>
+  </url>
+  <url><loc>https://waterwishnl.github.io/guide/stop-hatch-slamming.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/guide/stop-hatch-slamming.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/ratgeber/bootsluke-offen-halten.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://waterwishnl.github.io/nl/gids/bootluik-open-houden.html"/>
+  </url>
+  <url><loc>https://waterwishnl.github.io/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://waterwishnl.github.io/nl/"/>
+  </url>
+  <url><loc>https://waterwishnl.github.io/de/ratgeber/bootsluke-offen-halten.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/guide/stop-hatch-slamming.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/ratgeber/bootsluke-offen-halten.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://waterwishnl.github.io/nl/gids/bootluik-open-houden.html"/>
+  </url>
+  <url><loc>https://waterwishnl.github.io/nl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://waterwishnl.github.io/nl/"/>
+  </url>
+  <url><loc>https://waterwishnl.github.io/nl/gids/bootluik-open-houden.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/guide/stop-hatch-slamming.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/ratgeber/bootsluke-offen-halten.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://waterwishnl.github.io/nl/gids/bootluik-open-houden.html"/>
+  </url>
+</urlset>
