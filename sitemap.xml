@@ -5,6 +5,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://waterwishnl.github.io/nl/"/>
   </url>
+  <url><loc>https://waterwishnl.github.io/design-your-hatchmate.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/design-your-hatchmate.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/hatchmate-gestalten.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://waterwishnl.github.io/nl/ontwerp-je-hatchmate.html"/>
+  </url>
   <url><loc>https://waterwishnl.github.io/guide/stop-hatch-slamming.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/guide/stop-hatch-slamming.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/ratgeber/bootsluke-offen-halten.html"/>
@@ -20,6 +25,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://waterwishnl.github.io/nl/"/>
   </url>
+  <url><loc>https://waterwishnl.github.io/de/hatchmate-gestalten.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/design-your-hatchmate.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/hatchmate-gestalten.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://waterwishnl.github.io/nl/ontwerp-je-hatchmate.html"/>
+  </url>
   <url><loc>https://waterwishnl.github.io/de/ratgeber/bootsluke-offen-halten.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/guide/stop-hatch-slamming.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/ratgeber/bootsluke-offen-halten.html"/>
@@ -34,6 +44,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://waterwishnl.github.io/nl/"/>
+  </url>
+  <url><loc>https://waterwishnl.github.io/nl/ontwerp-je-hatchmate.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/design-your-hatchmate.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://waterwishnl.github.io/de/hatchmate-gestalten.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://waterwishnl.github.io/nl/ontwerp-je-hatchmate.html"/>
   </url>
   <url><loc>https://waterwishnl.github.io/nl/gids/bootluik-open-houden.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://waterwishnl.github.io/guide/stop-hatch-slamming.html"/>
